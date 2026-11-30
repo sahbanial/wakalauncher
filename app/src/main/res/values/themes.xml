@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.WakaLauncher" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
